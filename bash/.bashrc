@@ -22,6 +22,7 @@ alias gp="git push"
 alias gpl="git pull"
 alias gl="git log --oneline --graph --all"
 
+alias cp="wl-copy"
 
 PS1='[\u@\h \W]\$ '
 
